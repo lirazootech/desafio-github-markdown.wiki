@@ -91,5 +91,5 @@ Então na aba "wiki", cliquei em criar uma nova Wiki e descrevi com riqueza de d
 </p>
 
 <p align="center">
-Este curso é oferecido pela Digital Inovation One através da plataforma <a href="https://web.dio.me/home">dio.me</a>. O desafio foi proposto pela @alinealien no curso de Formação GitHub - Foundations.
+Este curso é oferecido pela Digital Inovation One através da plataforma <a href="https://web.dio.me/home">dio.me</a>.
 </p>
